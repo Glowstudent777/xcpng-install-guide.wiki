@@ -28,7 +28,9 @@ Now run the install script:
 sudo ./xo-install.sh --install
 ```
 
-When it's done the XO Lite portal should show a new VM called `xo-ce`. Now type `xsconsole` and navigate to `Virtual Machines` > `All VMs` and take note of the ip.
+When it's done the XO Lite portal should show a new VM called `xo-ce`.
+
+On the host machine SSH run the command `xsconsole`. Navigate to `Virtual Machines`, `All VMs`, and take note of the `xo-ce` vm ip.
 
 Now you can use the web interface or ssh into it with the ip.
 
