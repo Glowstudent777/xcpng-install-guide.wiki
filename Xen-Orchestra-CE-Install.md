@@ -1,4 +1,4 @@
-## Installing
+# Installing
 
 Find the host ip using the XCP-ng host machine.
 
@@ -38,7 +38,7 @@ The default gui login is `admin@admin.net`/`admin`.
 
 The default ssh login is `xo`/`xopass`.
 
-## Updating
+# Updating
 
 To update Xen orchestra cd into the `XenOrchestraInstallerUpdater` folder and run:
 ```bash
