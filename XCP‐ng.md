@@ -12,3 +12,15 @@
 4) Install XCP-ng
 
 The default login is `root`/`[password you set]`.
+
+# Updates
+
+SSH into the host machine and run
+```bash
+yum update
+```
+
+Restart the XAPI toolstack on the host
+```bash
+xe-toolstack-restart
+```
