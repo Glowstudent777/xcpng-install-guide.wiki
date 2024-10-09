@@ -1,5 +1,3 @@
-# Xen Orchestra CE
-
 ## Installing
 
 First SSH into the host machine.
