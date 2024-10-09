@@ -1,8 +1,10 @@
 ## Installing
 
-First SSH into the host machine.
+Find the host ip using the XCP-ng host machine.
 
-Install git with either `yum` or `apt-get`
+SSH into the host machine. The login will be `root`/`[password you set]`.
+
+Install `git` with either `yum` or `apt-get`
 
 ```bash
 yum install git
