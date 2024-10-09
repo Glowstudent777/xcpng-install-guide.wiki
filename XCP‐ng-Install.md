@@ -1,0 +1,15 @@
+# XCP-ng Install Guide
+
+## Prerequisites
+- [XCP-ng Iso](https://xcp-ng.org/#easy-to-install) (I'm using v8.3)
+- USB Stick
+- [Rufus](https://rufus.ie/en/)
+
+# XCP-ng
+
+1) Download the XCP-ng iso from [here](https://xcp-ng.org/#easy-to-install) or [here](https://updates.xcp-ng.org/isos/).
+2) Use Rufus to make a bootable usb drive with the XCP-ng iso.
+3) Boot off of the usb drive on the host machine
+4) Install XCP-ng
+
+The default login is `root`/`[password you set]`.
