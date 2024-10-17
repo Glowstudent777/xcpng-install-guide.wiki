@@ -13,7 +13,7 @@
 
 The default login is `root`/`[password you set]`.
 
-# Updates
+# Updating
 
 SSH into the host machine and run
 ```bash
