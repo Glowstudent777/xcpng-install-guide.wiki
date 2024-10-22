@@ -1,8 +1,13 @@
 # Physical to Virtual (P2V)
 
+
+## Prerequisites
+- A XCP-ng Server with Xen Orchestra
+- [Clonezilla](https://clonezilla.org/downloads.php)
+
 1. Select a new VM with a template that's similar to your physical OS (select name, description etc.)
 2. Select the right disk size, CPU, memory that you need for this new VM
-3. Select CloneZilla ISO and boot it
+3. Select Clonezilla ISO and boot it
 
 
 Now will be ready as Clonezilla destination.
