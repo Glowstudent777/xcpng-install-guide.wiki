@@ -5,6 +5,8 @@
 - A XCP-ng Server with Xen Orchestra
 - [Clonezilla](https://clonezilla.org/downloads.php)
 
+## Steps
+
 1. Select a new VM with a template that's similar to your physical OS (select name, description etc.)
 2. Select the right disk size, CPU, memory that you need for this new VM
 3. Select Clonezilla ISO and boot it
