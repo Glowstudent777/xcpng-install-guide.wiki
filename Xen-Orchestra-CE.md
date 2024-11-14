@@ -25,8 +25,34 @@ cd XenOrchestraInstallerUpdater
 
 Now run the install script:
 ```bash
-sudo ./xo-install.sh --install
+sudo ./xo-vm-import.sh
 ```
+
+You'll be asked what storage repository you want the VM to use:
+```
+Which storage repository should the VM use?
+default will attempt to use pool default SR
+
+1) [GUID]
+2) default
+Pick a number. CTRL+C to exit: 
+```
+
+Next you'll be asked what network to use:
+```
+1) [GUID] Host internal management network
+2) [GUID] Pool-wide network associated with eth0
+Pick a number. CTRL+C to exit: 
+```
+
+And finally you get to assign an IP to it:
+```
+Set network settings for VM. Leave IP-address as blank to use DHCP
+
+IP address:
+```
+
+It will now start downloading and importing the VM image.
 
 When it's done the XO Lite portal should show a new VM called `xo-ce`.
 
