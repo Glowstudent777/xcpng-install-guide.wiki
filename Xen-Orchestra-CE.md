@@ -80,6 +80,14 @@ If the information entered is correct the XO Lite host should show up with a gre
 
 # Updating
 
+SSH into the Xen Orchestra vm run:
+```bash
+git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git
+```
+```bash
+cd XenOrchestraInstallerUpdater
+```
+
 To update Xen orchestra cd into the `XenOrchestraInstallerUpdater` folder and run:
 ```bash
 sudo ./xo-install.sh --update
