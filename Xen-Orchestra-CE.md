@@ -64,6 +64,20 @@ The default gui login is `admin@admin.net`/`admin`.
 
 The default ssh login is `xo`/`xopass`.
 
+# Configuring
+
+The first thing you'll want to do after installation is to link the Xen Orchestra to XO Lite.
+
+Login to the Xen Orchestra portal and navigate to `Settings > Servers`.
+
+You'll be greeted with a form to add your host. Fill in the fields accordingly and hit `Connect`, for example:
+
+| label  | address[:port] | username | password   | Unauthorized Certificates | Pool        | HTTP proxy URL |
+| ------ | -------------- | -------- | ---------- | ------------------------- | ----------- | -------------- |
+| xcp-ng | [XO Lite IP]   | root     | [password] | Yes                       | Leave Blank | Leave Blank    |
+
+If the information entered is correct the XO Lite host should show up with a green status dot and show `Enabled`.
+
 # Updating
 
 To update Xen orchestra cd into the `XenOrchestraInstallerUpdater` folder and run:
