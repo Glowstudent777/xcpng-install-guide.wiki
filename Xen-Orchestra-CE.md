@@ -88,7 +88,21 @@ git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git
 cd XenOrchestraInstallerUpdater
 ```
 
-To update Xen orchestra cd into the `XenOrchestraInstallerUpdater` folder and run:
+Before updating modify the config to keep using self-generated certificates.
+```bash
+sudo nano xo-install.cfg
+```
+
+Here are the values that need to be set:
+```
+PORT="443"
+CONFIGUPDATE="true"
+PATH_TO_HTTPS_CERT=$INSTALLDIR/xo.crt
+PATH_TO_HTTPS_KEY=$INSTALLDIR/xo.key
+AUTOCERT="true"
+```
+
+Finally to update Xen orchestra cd into the `XenOrchestraInstallerUpdater` folder and run:
 ```bash
 sudo ./xo-install.sh --update
 ```
