@@ -24,3 +24,9 @@ Restart the XAPI toolstack on the host
 ```bash
 xe-toolstack-restart
 ```
+
+# Patches
+
+In Xen Orchestra navigate to `Home > Pools` and select your host from the list.
+
+Under Patches you will be able to install patches and reboot to apply them.
