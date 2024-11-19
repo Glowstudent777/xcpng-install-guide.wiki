@@ -96,7 +96,7 @@ git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git && cd XenO
 
 Before updating modify the config to keep using self-generated certificates.
 ```bash
-sudo nano xo-install.cfg
+cp sample.xo-install.cfg xo-install.cfg && sudo nano xo-install.cfg
 ```
 
 Here are the values that need to be set:
