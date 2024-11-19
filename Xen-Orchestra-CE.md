@@ -64,6 +64,13 @@ The default gui login is `admin@admin.net`/`admin`.
 
 The default ssh login is `xo`/`xopass`.
 
+<br>
+
+The vm installation folder can now be removed if you so choose:
+```bash
+cd ~ && sudo rm -rf XenOrchestraInstallerUpdater
+```
+
 # Configuring
 
 The first thing you'll want to do after installation is to link the Xen Orchestra to XO Lite.
