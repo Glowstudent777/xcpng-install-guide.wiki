@@ -87,12 +87,11 @@ If the information entered is correct the XO Lite host should show up with a gre
 
 # Updating
 
-SSH into the Xen Orchestra vm run:
+SSH into the Xen Orchestra vm.
+
+If this is your first time updating it, run the following commands:
 ```bash
-git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git
-```
-```bash
-cd XenOrchestraInstallerUpdater
+git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git && cd XenOrchestraInstallerUpdater
 ```
 
 Before updating modify the config to keep using self-generated certificates.
