@@ -4,13 +4,10 @@ Find the host ip using the XCP-ng host machine.
 
 SSH into the host machine. The login will be `root`/`[password you set]`.
 
-Install `git` with either `yum` or `apt-get`
+Install `git` with `yum`:
 
 ```bash
 yum install git
-```
-```bash
-apt-get install git
 ```
 
 Clone the Xen Orchestra Community Edition with this command:
