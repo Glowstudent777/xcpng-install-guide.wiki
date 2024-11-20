@@ -12,12 +12,7 @@ yum install git
 
 Clone the Xen Orchestra Community Edition with this command:
 ```bash
-git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git
-```
-
-Cd into the setup directory:
-```bash
-cd XenOrchestraInstallerUpdater
+git clone https://github.com/ronivay/XenOrchestraInstallerUpdater.git && cd XenOrchestraInstallerUpdater
 ```
 
 Now run the install script:
